@@ -1,0 +1,125 @@
+--- START OF PDF 5 TEXT ---
+Operative Unternehmenssteuerung SS 2025 Übung 5: Kennzahlen und Budgetierung Seite 1 von 4 
+Operative Unternehmenssteuerung – SS 2025 
+Übung 5: Kennzahlen- und Budgetierungssysteme als Informations- und Steuerungs-
+instrument 
+Aufgabe 7: Produktions- und Logistikkennzahlen 
+Für da s vergangen e Jah r wil l de r Geschäftsführe r eine s Massivholzmöbelhersteller s ver-
+schiedene Produktion s- un d Logistikkennzahle n ermitteln , u m Rückschlü sse au f Verbesse-
+rungspotentiale ziehen zu können. 
+Dazu werden Ihnen folgende produktbezogene Informationen bereitgestellt: 
+Produktgruppe Tische Schränke 
+Produkt Couchtisch Schreib-
+tisch Esstisch Kleider-
+schrank 
+Akten-
+schrank 
+Produktionsmenge in ein-
+wandfreier Qualität (ME) 150 130 220 120 60 
+Ausschussmenge (ME) 5 20 10 8 3 
+ausgelieferte Menge (ME) 150 130 210 110 60 
+Holzverbrauch (m³) 390 750 1.840 1.920 700 
+Herstellkosten (€/ME) 125 180 475 600 300 
+∅ Lagerbestand (ME) 45 15 20 50 15 
+a) Bestimmen und beurteilen Sie die folgenden Kennzahlen für die einzelnen Produkte bezogen
+auf das vergangene Jahr:
+- Ausschussrate,
+- Holz-Produktivität,
+- Kapitalbindungskosten (Zinssatz: 12 %),
+- Umschlagshäufigkeit und
+- Lagerreichweite (bei 250 Auslieferungstagen im Betrachtungszeitraum).
+b) Wie hoch hätte unter sonst gleichen Bedingungen die Ausschussmenge an Schreibtischen
+sein dürfen, damit die Ausschussrate dieses Produktes maximal 7,5 % beträgt?
+Operative Unternehmenssteuerung SS 2025 Übung 5: Kennzahlen und Budgetierung Seite 2 von 4 
+Aufgabe 8: Budgetierung 
+In einem Unternehmen soll eine Budgetierung für das nächste Jahr durchgeführt werden. Bisher 
+sind die nachfolgend dargestellten Aktionspläne und Teilbudgets angefertigt worden. 
+Aktionspläne: 
+Absatzaktionsplan (Angaben in ME) 
+Produkt Absatzmarkt 1 Absatzmarkt 2 Summe 
+A 750 500 1.250 
+B 500 300 800 
+Produktionsaktionsplan (Angaben in ME) 
+Produkt Absatz Anfangsbestand Endbestand Produktion 
+A 1.250 0 500 1.750 
+B 800 400 200 600 
+Beschaffungsaktionsplan (Angaben in ME) 
+Material Produktion A Produktion B Anfangsbestand Endbestand Einkauf 
+M1 5.250 1.200 250 400 6.600 
+M2 7.000 1.800 350 100 8.550 
+Teilbudgets: 
+Umsatzbudget 
+Produkt Absatz (in ME) Preis (€/ME) Umsatz (€) 
+A 1.250 140 175.000 
+B 800 90 72.000 
+Materialkostenbudget 
+M1 M2 Summe 
+Produkt Menge (ME) Wert (€) Menge (ME) Wert (€) Wert (€) 
+A 5.250 13.125 7.000 28.000 41.125 
+B 1.200 3.000 1.800 7.200 10.200 
+Summen 6.450 16.125 8.800 35.200 51.325 
+Beschaffungsbudget 
+M1 M2 Summe 
+Menge (ME) Wert (€) Menge (ME) Wert (€) Wert (€) 
+Materialver-
+brauch der 
+Produktion 
+6.450 16.125 8.800 35.200 51.325 
+AB 250 625 350 1.400 2.025 
+EB 400 1.000 100 400 1.400 
+Beschaffung 6.600 16.500 8.550 34.200 50.700 
+Operative Unternehmenssteuerung SS 2025 Übung 5: Kennzahlen und Budgetierung Seite 3 von 4 
+Verwaltungskostenbudget 
+Verwaltungskosten (€) 
+Verteilung fix variabel Summe 
+A 4.000 5.250 9.250 
+B 2.000 2.160 4.160 
+nicht zurechenbar 6.000 6.000 
+Summe 12.000 7.410 19.410 
+Vertriebskostenbudget 
+Vertriebskosten (€) 
+Verteilung fix variabel Summe 
+A 3.000 3.500 6.500 
+B 2.500 1.440 3.940 
+nicht zurechenbar 4.000 4.000 
+Summe 9.500 4.940 14.440 
+Investitionsbudget 
+Investitionen (€) Abschreibungen (€) Veränderung (€) 
+Gebäude 20.000 25.000 –5.000
+Maschinen 25.000 10.000 15.000 
+Summe 45.000 35.000 10.000 
+Die Anfangsbestände für die Gebäude und Maschinen betragen 420.000 € (Gebäude) sowie  
+210.000 € (Maschinen). 
+Die zwei Produkte werden in zwei Fertigungsstufen (Fertigung 1 und Fertigung 2) hergestellt. 
+Hierzu sind folgende Informationen bekannt: 
+Fertigungs-
+stelle 
+Fixkosten 
+(€) 
+Normal-
+beschäftigung 
+(Stunden) 
+variabler 
+Stundensatz 
+(€/h) 
+Fertigungszeit (h/ME) 
+A B 
+Fertigung 1 25.000 2.500 28 1 0,75 
+Fertigung 2 12.000 1.200 32 0,5 0,75 
+Weiterhin sind die folgenden Angaben zu berücksichtigen: 
+Anfangsbestand (€) Sollendbestand (€) 
+Kasse 18.175 zu berechnen 
+Forderungen aus L. u. L. 50.000 30.000 
+Darlehen 250.000 250.000 
+Verbindlichkeiten aus L. u. L. 75.000 65.000 
+Der Darlehensbestand zu Periodenbeginn ist mit 4,5 % zu verzinsen. Der Kassenendbestand soll 
+sich aus dem Anfangsbestand zuzüglich der Ein zahlungen und abzüglich der Aus zahlungen 
+ergeben. 
+Operative Unternehmenssteuerung SS 2025 Übung 5: Kennzahlen und Budgetierung Seite 4 von 4 
+Die Anfangsbestände an Material bzw. Fertigprodukten werden zu aktuellen Preisen bzw. Her -
+stellkosten (Vollkosten bei Normalbeschäftigung) bewertet. Die Abschreibungsbeträge sind in 
+den Fixkosten der Fertigungs-, Verwaltungs- und Vertriebsstellen enthalten. 
+Die Höhe des Eigenkapitals beträgt zu Beginn und zum Ende des Jahres 406.000 €. 
+Vervollständigen Sie das Budgetsystem auf Vollkostenbasis (s. Datei Vorlage). 
+
+--- END OF PDF 5 TEXT ---
